@@ -3,6 +3,9 @@
 SQL Server project: database design with business-rule constraints,
 plus 24 analytical queries for a fictional Egyptian yoghurt manufacturer.
 
+## Database diagram
+![ERD](erd.png)
+
 ## What's inside
 - `01_nilecult_ddl.sql`: creates the 10-table database with
   PRIMARY KEY, FOREIGN KEY, UNIQUE, CHECK, and DEFAULT constraints
